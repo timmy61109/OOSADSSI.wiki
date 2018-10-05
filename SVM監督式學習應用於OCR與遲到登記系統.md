@@ -27,3 +27,4 @@ SVM:
 ## 六、結論
 
 ## 七、參考資料及其他
+https://www.youtube.com/watch?v=KTeVOb8gaD4&t=136s
